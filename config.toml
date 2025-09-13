@@ -1,0 +1,9 @@
+vault="path/to/obsidian/vault"
+output="output/directory"
+
+[zola]
+base_url = "https://www.websiteurl.com"
+title = "Website Title"
+
+[log]
+level = "INFO"
